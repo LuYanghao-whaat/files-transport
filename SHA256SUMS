@@ -1,0 +1,17 @@
+e8b244811d40ed250c490bb58fe5746fca915e87d0d69a651182dad50bcee855  comparisons/qwen3-0.6b/v0.1-step132/adapter_config.json
+40b199c813be6e408e992486fe191b3fefa9d92efa60798c8e9317f3ff29f3cc  comparisons/qwen3-0.6b/v0.1-step132/adapter_model.safetensors
+0c60312745ad921781e64f7b5936de2859a2abc7c83b3f47fc5e08b84a91516c  comparisons/qwen3-8b/v0.6-full/Wenbi-0.6-full-LoRA.gguf
+e8b244811d40ed250c490bb58fe5746fca915e87d0d69a651182dad50bcee855  weights/qwen3-0.6b/v0.1/adapter_config.json
+3834010150cdfd74fc0b9e9f49c5bd4e0e922d50aaec6121d3e491d7f33c9829  weights/qwen3-0.6b/v0.1/adapter_model.safetensors
+67f7654dc781f8cfa17a0dedfbf609f822ccb51fede43078cc178aee5e999599  weights/qwen3-8b/v0.10.1/Wenbi-0.10.1-LoRA.gguf
+a859804adda585d443d397c2b28f41a4afee682e460c62e29cf1b21404dc6ed3  weights/qwen3-8b/v0.10/Wenbi-0.10-LoRA.gguf
+4c9b433fe2034ea013909979d9ed21811a936211c7645536be517e4e6022cb96  weights/qwen3-8b/v0.2/Wenbi-0.2-LoRA.gguf
+456075da3d871e65542be3cb929a6d7369560092f4f9905ace98be9e010f2af8  weights/qwen3-8b/v0.3.1/Wenbi-0.3.1-LoRA.gguf
+790d2c7f04c75f6d8f69033452278b10b27f1058be4a892bc96f0765d0b9b497  weights/qwen3-8b/v0.3/Wenbi-0.3-LoRA.gguf
+31af4afa7e38958ccae76eb2c686b7583992f5ff54a190cdfc1df69ccb9704ab  weights/qwen3-8b/v0.4/Wenbi-0.4-LoRA.gguf
+9351468bc86d135613e9932426b15f0572f8cf34383896487fddefa174e92b96  weights/qwen3-8b/v0.5/Wenbi-0.5-LoRA.gguf
+c0f56a299f11454cd5c09aaaee8f1918959516f48d3e27ab4ed7fb9f77f4024b  weights/qwen3-8b/v0.6/Wenbi-0.6-LoRA.gguf
+7e8e2536f6d22877fedc74f1f8af81e0debd0adef488b15b00f4564f2430b19e  weights/qwen3-8b/v0.7/Wenbi-0.7-LoRA.gguf
+8e97af88a17c91579e74ed8768ae8da00c35acf36b065189a504b4c94fd7ad2e  weights/qwen3-8b/v0.7L/Wenbi-0.7L-LoRA.gguf
+0d5096016caed8b366c93e7815fc4acf9ba96e85936daa1e5a828b3080986c19  weights/qwen3-8b/v0.8/Wenbi-0.8-LoRA.gguf
+d257ca41782447616f9f51a994fb8f3683ac438f4fcc8f64a4aa436957bd8d78  weights/qwen3-8b/v0.9/Wenbi-0.9-LoRA.gguf
